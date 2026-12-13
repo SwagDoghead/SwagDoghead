@@ -7,7 +7,7 @@
 <hr>
 
 <details>
-  <summary> <img width="20" height="20" alt="4189" src="https://github.com/user-attachments/assets/a22f7ca4-fc72-4f10-be27-9e2cddbc3857" />
+  <summary> <img width="50" height="50" alt="4189" src="https://github.com/user-attachments/assets/a22f7ca4-fc72-4f10-be27-9e2cddbc3857" />
  </summary>
   
   <br>
