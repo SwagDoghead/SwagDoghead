@@ -7,7 +7,7 @@
 <hr>
 
 <div align="center">
-<img width="720" height="404" alt="4191" src="https://github.com/user-attachments/assets/592b4317-3e45-4c29-93ce-19a297fa8755" />
+<img width="720" height="404" alt="4194" src="https://github.com/user-attachments/assets/5563c1e9-ff62-41f6-a9da-faa6d46f022e" />
 </div>
 
 <details>
