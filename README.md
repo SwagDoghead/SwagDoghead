@@ -7,7 +7,8 @@
 <hr>
 
 <details>
-  <summary> <img width="33" height="31" alt="3574" src="https://github.com/user-attachments/assets/124b8d6f-d28d-468b-9db1-c7ac60647cd2"/> </summary>
+  <summary> <img width="20" height="20" alt="4189" src="https://github.com/user-attachments/assets/a22f7ca4-fc72-4f10-be27-9e2cddbc3857" />
+ </summary>
   
   <br>
   buoy shut the hell up and color my tree
