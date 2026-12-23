@@ -12,7 +12,7 @@
 </div>
 
 <details>
-  <summary> <<img width="30" height="30" alt="4556" src="https://github.com/user-attachments/assets/7963a436-07ef-4cb6-90ec-744a1f5841ab" />
+  <summary> <img width="30" height="30" alt="4556" src="https://github.com/user-attachments/assets/7963a436-07ef-4cb6-90ec-744a1f5841ab" />
 
  </summary>
   
