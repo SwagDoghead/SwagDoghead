@@ -7,11 +7,13 @@
 <hr>
 
 <div align="center">
-<img width="720" height="404" alt="4194" src="https://github.com/user-attachments/assets/5563c1e9-ff62-41f6-a9da-faa6d46f022e" />
+ <img width="640" height="480" alt="4555" src="https://github.com/user-attachments/assets/ab255508-da93-4729-b81a-e89c0849f4fb" />
+
 </div>
 
 <details>
-  <summary> <img width="40" height="40" alt="4189" src="https://github.com/user-attachments/assets/a22f7ca4-fc72-4f10-be27-9e2cddbc3857" />
+  <summary> <<img width="30" height="30" alt="4556" src="https://github.com/user-attachments/assets/7963a436-07ef-4cb6-90ec-744a1f5841ab" />
+
  </summary>
   
   <br>
